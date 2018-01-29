@@ -1,3 +1,6 @@
 Testing codecogs solution:
 
 ![whats](https://latex.codecogs.com/gif.latex?\LARGE&space;x&space;=&space;{-b&space;\pm&space;\sqrt{b^2-4ac}&space;\over&space;2a})
+
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\dpi{300}&space;a^2=b^2&plus;c^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\dpi{300}&space;a^2=b^2&plus;c^2" title="a^2=b^2+c^2" /></a>
